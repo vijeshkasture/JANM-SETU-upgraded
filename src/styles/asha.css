@@ -1,20 +1,101 @@
+/* ASHA specific styles */
+
+.appointment-list {
+  display: flex;
+  flex-direction: column;
+}
+
 .appointment-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 10px 0;
-  border-bottom: 1px solid #f1f5f9;
+  padding: 16px;
+  border-bottom: 1px solid var(--border-light);
+  transition: background-color 0.2s;
 }
 
-.appointment-info p {
+.appointment-row:last-child {
+  border-bottom: none;
+}
+
+.appointment-row:hover {
+  background-color: #f8fafc;
+}
+
+.appointment-row.completed-row {
+  background-color: #f0fdf4;
+  /* faint green bg for completed */
+}
+
+.appointment-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.child-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--brand);
+  margin: 0;
+}
+
+.appt-details {
+  display: flex;
+  gap: 16px;
   font-size: 13px;
-  color: #475569;
+  color: var(--text-muted);
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.appointment-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.action-btn {
+  min-width: 90px;
+  font-size: 12px;
+  padding: 6px 12px;
+}
+
+.badge {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.badge.scheduled {
+  background-color: var(--secondary);
+  color: var(--primary);
+}
+
+.badge.completed,
+.badge.done {
+  background-color: var(--success-bg);
+  color: var(--success-text);
 }
 
 .scan-box {
   margin-top: 16px;
-  border: 1px dashed #cbd5f5;
+  border: 1px dashed var(--primary);
   border-radius: 12px;
-  padding: 24px;
+  padding: 32px;
   text-align: center;
+  background-color: #f8fafc;
+}
+
+.empty-msg {
+  color: var(--text-muted);
+  font-style: italic;
+  padding: 16px;
 }

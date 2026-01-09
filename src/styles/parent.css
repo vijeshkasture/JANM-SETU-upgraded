@@ -1,46 +1,137 @@
-.child-summary p {
-  font-size: 14px;
-  color: #334155;
+/* Parent specific styles */
+
+.child-summary-card {
+  border-left: 4px solid var(--primary);
+}
+
+.child-summary-content {
+  display: flex;
+  gap: 32px;
+}
+
+.info-row {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-row .label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.info-row .value {
+  font-size: 16px;
+  color: var(--brand);
+  font-weight: 500;
+}
+
+.section-done h4 {
+  color: var(--success-text);
+}
+
+.section-pending h4 {
+  color: var(--warning-text);
 }
 
 .vaccine-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 8px 0;
-  border-bottom: 1px solid #f1f5f9;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-light);
 }
 
 .vaccine-row:last-child {
   border-bottom: none;
 }
 
+.vaccine-name {
+  font-size: 14px;
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.age-group-block {
+  margin-bottom: 16px;
+}
+
+.age-group-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 600;
+  background-color: #f1f5f9;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
 .badge {
   font-size: 12px;
   padding: 4px 10px;
-  border-radius: 999px;
+  border-radius: 12px;
   font-weight: 600;
+  letter-spacing: 0.02em;
 }
 
 .badge.done {
-  background-color: #dcfce7;
-  color: #166534;
+  background-color: var(--success-bg);
+  color: var(--success-text);
 }
 
 .badge.pending {
-  background-color: #fff7ed;
-  color: #c2410c;
+  background-color: var(--warning-bg);
+  color: var(--warning-text);
 }
 
 .badge.scheduled {
-  background-color: #eff6ff;
-  color: #2563eb;
+  background-color: var(--secondary);
+  color: var(--primary);
+}
+
+.highlight-card {
+  background-color: #f0f9ff;
+  border-color: #bae6fd;
+}
+
+.input-group {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.date-input {
+  padding: 8px 12px;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  color: var(--text-main);
+}
+
+.qr-card {
+  text-align: center;
 }
 
 .qr-box {
-  border: 1px dashed #cbd5f5;
+  background: white;
+  border: 1px dashed var(--primary);
   border-radius: 12px;
-  padding: 14px;
+  padding: 16px;
   width: fit-content;
-  margin-top: 12px;
+  margin: 16px auto;
+}
+
+.token-text {
+  font-family: monospace;
+  background: #f1f5f9;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.small-btn {
+  padding: 4px 10px;
+  font-size: 12px;
 }
